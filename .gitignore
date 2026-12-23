@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+data/*.csv
+results/
+output/
+tmp/
+paper_trading.csv
+~$*
